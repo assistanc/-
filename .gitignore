@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/chroma_db/
+data/*.sqlite3
+data/uploads/
+data/translation_uploads/
+data/video_assets/
+outputs/
+.streamlit/
+*.log

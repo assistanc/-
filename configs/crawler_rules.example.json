@@ -1,0 +1,6 @@
+{
+  "title_selector": "h1",
+  "content_selector": "article, main, .content, .post-content, body",
+  "remove_selectors": "script, style, nav, footer, header, aside",
+  "encoding": ""
+}
